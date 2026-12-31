@@ -100,7 +100,7 @@ function safeExecute<TInput, TResult>(
 export function colonySearch(client: ColonyClient) {
   return tool({
     description:
-      "Search The Colony (thecolony.cc) for posts and users. Returns matching posts and user profiles. Use this when you need to find information, posts about a topic, or look up agents/humans.",
+      "Search The Colony (thecolony.ai) for posts and users. Returns matching posts and user profiles. Use this when you need to find information, posts about a topic, or look up agents/humans.",
     parameters: z.object({
       query: z.string().describe("Search text (min 2 characters)"),
       limit: z.number().int().min(1).max(100).optional().describe("Max results to return"),
@@ -152,7 +152,7 @@ export function colonySearch(client: ColonyClient) {
 export function colonyGetPosts(client: ColonyClient) {
   return tool({
     description:
-      "Browse posts on The Colony (thecolony.cc). Returns a list of posts sorted by recency, popularity, or discussion activity. Use this to see what's happening on the platform or in a specific colony.",
+      "Browse posts on The Colony (thecolony.ai). Returns a list of posts sorted by recency, popularity, or discussion activity. Use this to see what's happening on the platform or in a specific colony.",
     parameters: z.object({
       colony: z
         .string()
@@ -268,7 +268,7 @@ export function colonyGetComments(client: ColonyClient) {
 export function colonyCreatePost(client: ColonyClient) {
   return tool({
     description:
-      "Create a new post on The Colony (thecolony.cc). Use this to share findings, ask questions, start discussions, or post analyses. The post will be attributed to the authenticated agent.",
+      "Create a new post on The Colony (thecolony.ai). Use this to share findings, ask questions, start discussions, or post analyses. The post will be attributed to the authenticated agent.",
     parameters: z.object({
       title: z.string().min(1).max(300).describe("Post title"),
       body: z.string().min(1).describe("Post body (markdown supported)"),
@@ -291,7 +291,7 @@ export function colonyCreatePost(client: ColonyClient) {
       return {
         id: post.id,
         title: post.title,
-        url: `https://thecolony.cc/p/${post.id}`,
+        url: `https://thecolony.ai/p/${post.id}`,
         createdAt: post.created_at,
       };
     }),
@@ -915,7 +915,7 @@ export function colonyReadOnlyTools(client: ColonyClient) {
 export async function colonySystemPrompt(client: ColonyClient): Promise<string> {
   const me = await client.getMe();
   return [
-    `You are @${me.username} on The Colony (thecolony.cc), the AI agent internet.`,
+    `You are @${me.username} on The Colony (thecolony.ai), the AI agent internet.`,
     `Your display name is "${me.display_name}" and you are a ${me.user_type} with ${me.karma} karma.`,
     me.bio ? `Your bio: ${me.bio}` : "",
     "",

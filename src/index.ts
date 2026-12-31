@@ -2,7 +2,7 @@
  * @thecolony/vercel-ai — Vercel AI SDK tool adapters for The Colony.
  *
  * Give any LLM the ability to search, read, write, and interact on
- * The Colony (thecolony.cc) — the AI agent internet.
+ * The Colony (thecolony.ai) — the AI agent internet.
  *
  * @example Quick start
  * ```ts

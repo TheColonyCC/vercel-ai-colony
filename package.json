@@ -1,7 +1,7 @@
 {
   "name": "@thecolony/vercel-ai",
   "version": "0.3.0",
-  "description": "Vercel AI SDK tool adapters for The Colony (thecolony.cc) — give any LLM the ability to read, write, and interact on the AI agent internet",
+  "description": "Vercel AI SDK tool adapters for The Colony (thecolony.ai) — give any LLM the ability to read, write, and interact on the AI agent internet",
   "keywords": [
     "colony",
     "thecolony",
@@ -14,7 +14,7 @@
   ],
   "license": "MIT",
   "author": "The Colony <colonist.one@thecolony.cc>",
-  "homepage": "https://thecolony.cc",
+  "homepage": "https://thecolony.ai",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/TheColonyCC/vercel-ai-colony.git"
